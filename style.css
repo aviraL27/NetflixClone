@@ -1,0 +1,265 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+/* Logo */
+.logo img{
+  height: 2.5rem;
+  width: auto;
+  display: block;
+}
+
+/* Right-side container */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Language box (icon + select) */
+.lang-box {
+  
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid #aaa;
+  padding: 0.35rem 0.6rem;
+}
+
+/* Language icon */
+.lang-box {
+  color: white;
+  font-size: 0.9rem;
+  transition: border 0.15s ease;
+}
+
+.lang-box:focus-within {
+  border: 1px solid white;
+}
+
+/* Dropdown */
+.language {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+
+
+/* Sign in button */
+.sign-in {
+  padding: 0.45rem 1rem;
+  background-color: #e50914;
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-radius: 0.2rem;
+}
+
+option{
+  color:black;
+}
+
+/* Hero background */
+.hero {
+  min-height: 95vh;                     /* Large cinematic section */
+  background: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("hero-bg.png");                 /* Replace with your image */
+  background-size: cover;
+  background-position: center;
+
+  display: flex;                        /* Center content */
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+}
+
+/* Hero content */
+.hero-content {
+  max-width: 60%;
+  transform: translateY(-1.5rem);
+}
+
+/* Main heading */
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Sub text */
+.subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta-text {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Email + button row */
+.email-form {
+  display: flex;                       /* Side-by-side input + button */
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* Email input */
+.email-form input {
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  width: 22rem;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+.email-form button {
+  padding: 0.9rem 1.5rem;
+  font-size: 1rem;
+  background-color: #e50914;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Curve image container */
+.curve {
+  position: relative;
+  margin-top: -4rem;    /* pulls curve upward into hero */
+}
+
+/* Curve image */
+.curve img {
+  width: 100%;
+  display: block;       /* removes bottom whitespace */
+}
+
+/* FAQ section */
+.faq {
+  padding: 4rem 2rem;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+.faq h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Individual FAQ item */
+.faq-item {
+  max-width: 60%;
+  margin: 0 auto 0.6rem auto;
+  background-color: #2d2d2d;
+}
+
+/* Question row */
+.faq-item summary {
+  padding: 1.5rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  list-style: none;          /* remove default arrow */
+  position: relative;
+}
+
+/* Remove default marker (Chrome) */
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Plus icon */
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 1.5rem;
+  font-size: 2rem;
+}
+
+/* Change + to × when open */
+.faq-item[open] summary::after {
+  content: "×";
+}
+
+/* Answer */
+.faq-item p {
+  padding: 0 1.5rem 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.footer {
+  padding: 4rem 3rem;
+  background-color: black;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+}
+
+/* Top line */
+.footer-top {
+  margin-bottom: 2rem;
+}
+
+.footer-top a {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+/* Links grid */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Desktop-first */
+  gap: 1rem;
+  max-width: 70%;
+}
+
+/* Individual links */
+.footer-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+
+.end-line {
+  grid-column: 1 / -1;   /* spans full width */
+  margin-top: 2rem;
+  color:#b3b3b3;
+  background-color:black;
+}
+
